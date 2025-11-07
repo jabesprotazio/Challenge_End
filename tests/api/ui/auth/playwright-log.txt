@@ -1,0 +1,183 @@
+{"level":30,"time":"2025-11-07T16:22:52.427Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Listening on 127.0.0.1:55417"}
+(node:20112) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-11-07T16:22:53.033Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-11-07T16:22:53.134Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2025-11-07T16:22:53.135Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-11-07T16:22:53.135Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-11-07T16:22:53.144Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-11-07T16:22:53.144Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@739dca0cdee818a399d1878a9cb8bc58\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=d84fd3f8-5e87-4216-a25e-50860bd117e3\"}"}
+{"level":30,"time":"2025-11-07T16:22:53.160Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Setting default timeout for context context=e81805e0-0464-4241-9e06-d64ee7c9b9bb to 10000"}
+{"level":30,"time":"2025-11-07T16:22:53.160Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Changed active context: context=e81805e0-0464-4241-9e06-d64ee7c9b9bb"}
+{"level":30,"time":"2025-11-07T16:22:53.253Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Video path: undefined"}
+{"level":30,"time":"2025-11-07T16:22:53.253Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Changed active page"}
+{"level":30,"time":"2025-11-07T16:22:53.556Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method newPage"}
+{"level":30,"time":"2025-11-07T16:22:53.561Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:53.562Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with text=Welcome to Cinema App in page."}
+{"level":30,"time":"2025-11-07T16:22:53.747Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:53.761Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method goTo"}
+{"level":30,"time":"2025-11-07T16:22:53.881Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method goTo"}
+{"level":30,"time":"2025-11-07T16:22:53.886Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:53.886Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:53.944Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:53.950Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:53.950Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:53.979Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:53.986Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:53.986Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#password in page."}
+{"level":30,"time":"2025-11-07T16:22:54.005Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:54.011Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method click"}
+{"level":30,"time":"2025-11-07T16:22:54.012Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with //button[contains(text(), 'Entrar')] in page."}
+{"level":30,"time":"2025-11-07T16:22:54.094Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method click"}
+{"level":30,"time":"2025-11-07T16:22:54.111Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:54.111Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with text=Welcome to Cinema App in page."}
+{"level":30,"time":"2025-11-07T16:22:54.362Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:54.393Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-11-07T16:22:54.409Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Removed page=edf26fdb-ccf7-4dc1-b4ca-7a033d35ee41 from context=e81805e0-0464-4241-9e06-d64ee7c9b9bb page stack"}
+{"level":30,"time":"2025-11-07T16:22:54.466Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:12227:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13124:59)
+    at PlaywrightServer.setTimeout (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13372:57)
+    at Object.onReceiveHalfClose (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:530:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-11-07T16:22:54.474Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:54.475Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:54.484Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:54.484Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:54.488Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-11-07T16:22:54.605Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2025-11-07T16:22:54.606Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-11-07T16:22:54.605Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-11-07T16:22:54.612Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-11-07T16:22:54.612Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@a514ba994b4e30e282f858d505787b46\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=72f303bf-d4f2-4ff3-b373-830972f2df13\"}"}
+{"level":30,"time":"2025-11-07T16:22:54.618Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Setting default timeout for context context=08bdb816-29e1-489a-b802-044c55e9298d to 10000"}
+{"level":30,"time":"2025-11-07T16:22:54.619Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Changed active context: context=08bdb816-29e1-489a-b802-044c55e9298d"}
+{"level":30,"time":"2025-11-07T16:22:54.770Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Video path: undefined"}
+{"level":30,"time":"2025-11-07T16:22:54.770Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Changed active page"}
+{"level":30,"time":"2025-11-07T16:22:55.108Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method newPage"}
+{"level":30,"time":"2025-11-07T16:22:55.114Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:55.114Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with text=Welcome to Cinema App in page."}
+{"level":30,"time":"2025-11-07T16:22:55.287Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:55.295Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method goTo"}
+{"level":30,"time":"2025-11-07T16:22:55.384Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method goTo"}
+{"level":30,"time":"2025-11-07T16:22:55.388Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:55.388Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:55.453Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:55.457Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:55.457Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:55.473Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:55.476Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:55.476Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#password in page."}
+{"level":30,"time":"2025-11-07T16:22:55.488Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:55.492Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method click"}
+{"level":30,"time":"2025-11-07T16:22:55.492Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with //button[contains(text(), 'Entrar')] in page."}
+{"level":30,"time":"2025-11-07T16:22:55.572Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method click"}
+{"level":30,"time":"2025-11-07T16:22:58.599Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:58.599Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:58.638Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:58.642Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:58.642Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#password in page."}
+{"level":30,"time":"2025-11-07T16:22:58.647Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:58.651Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-11-07T16:22:58.652Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","Take screenshot with options: ":{"path":"C:\\QAx\\projects\\cinema-challenge-end\\tests\\api\\ui\\auth\\browser\\screenshot\\robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2025-11-07T16:22:58.824Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-11-07T16:22:58.831Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-11-07T16:22:58.834Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Removed page=07b562b3-a970-4968-be9a-ea4831f54616 from context=08bdb816-29e1-489a-b802-044c55e9298d page stack"}
+{"level":30,"time":"2025-11-07T16:22:58.886Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:12227:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13124:59)
+    at PlaywrightServer.setTimeout (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13372:57)
+    at Object.onReceiveHalfClose (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:530:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-11-07T16:22:58.890Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:58.890Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:58.893Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:58.893Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:22:58.897Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-11-07T16:22:58.978Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2025-11-07T16:22:58.978Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-11-07T16:22:58.978Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-11-07T16:22:58.984Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-11-07T16:22:58.984Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@f21cd863f35047baf6695da2d778b9bd\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=7f6de724-3db6-4a02-9d31-7735bf302879\"}"}
+{"level":30,"time":"2025-11-07T16:22:58.989Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Setting default timeout for context context=7319a17a-055e-4714-bf02-2d0ae59fd6b9 to 10000"}
+{"level":30,"time":"2025-11-07T16:22:58.989Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Changed active context: context=7319a17a-055e-4714-bf02-2d0ae59fd6b9"}
+{"level":30,"time":"2025-11-07T16:22:59.093Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Video path: undefined"}
+{"level":30,"time":"2025-11-07T16:22:59.093Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Changed active page"}
+{"level":30,"time":"2025-11-07T16:22:59.458Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method newPage"}
+{"level":30,"time":"2025-11-07T16:22:59.464Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:59.464Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with text=Welcome to Cinema App in page."}
+{"level":30,"time":"2025-11-07T16:22:59.617Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:59.629Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method goTo"}
+{"level":30,"time":"2025-11-07T16:22:59.765Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method goTo"}
+{"level":30,"time":"2025-11-07T16:22:59.769Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:59.769Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:59.828Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:22:59.834Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:59.834Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:22:59.849Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:59.855Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:59.855Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#password in page."}
+{"level":30,"time":"2025-11-07T16:22:59.870Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method fillText"}
+{"level":30,"time":"2025-11-07T16:22:59.874Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method click"}
+{"level":30,"time":"2025-11-07T16:22:59.874Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with //button[contains(text(), 'Entrar')] in page."}
+{"level":30,"time":"2025-11-07T16:22:59.961Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method click"}
+{"level":30,"time":"2025-11-07T16:23:02.990Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:23:02.990Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#email in page."}
+{"level":30,"time":"2025-11-07T16:23:03.015Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:23:03.019Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:23:03.019Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Strict mode is enabled, find Locator with css=#password in page."}
+{"level":30,"time":"2025-11-07T16:23:03.024Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-11-07T16:23:03.030Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-11-07T16:23:03.030Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","Take screenshot with options: ":{"path":"C:\\QAx\\projects\\cinema-challenge-end\\tests\\api\\ui\\auth\\browser\\screenshot\\robotframework-browser-screenshot-2.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2025-11-07T16:23:03.209Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-11-07T16:23:03.215Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-11-07T16:23:03.219Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Removed page=b18ba60d-1c28-493e-8144-f92d94488115 from context=7319a17a-055e-4714-bf02-2d0ae59fd6b9 page stack"}
+{"level":30,"time":"2025-11-07T16:23:03.285Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:12227:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13124:59)
+    at PlaywrightServer.setTimeout (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13372:57)
+    at Object.onReceiveHalfClose (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:530:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-11-07T16:23:03.291Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:23:03.291Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:12227:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13124:59)
+    at PlaywrightServer.setTimeout (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js:13372:57)
+    at Object.onReceiveHalfClose (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1461:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:575:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:615:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:382:18)
+    at ServerHttp2Stream.emit (node:events:530:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-11-07T16:23:03.298Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:23:03.298Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-11-07T16:23:03.351Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-11-07T16:23:03.351Z","pid":20112,"hostname":"DESKTOP-A55RT1Q","msg":"End of node method closeAllBrowsers"}

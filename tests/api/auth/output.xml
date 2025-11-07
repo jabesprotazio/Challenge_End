@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-11-06T16:37:07.004260" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\QAx\projects\cinema-challenge-end\tests\api\auth\login.robot">
+<kw name="API Setup" owner="base_api" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-11-06T16:37:07.183464" level="INFO">Creating Session using : alias=cinema_api, url=http://localhost:3000/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>cinema_api</arg>
+<arg>${API_BASE_URL}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-11-06T16:37:07.183264" elapsed="0.000423"/>
+</kw>
+<status status="PASS" start="2025-11-06T16:37:07.182754" elapsed="0.001031"/>
+</kw>
+<test id="s1-t1" name="Successful Login With Valid Credentials Via API" line="13">
+<kw name="Login User" owner="auth_api">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.185029" level="INFO">${headers} = {'Content-Type': 'application/json'}</msg>
+<var>${headers}</var>
+<arg>Content-Type=application/json</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.184766" elapsed="0.000296"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.185425" level="INFO">${body} = {'email': 'adminisr@example.com', 'password': 'admin123'}</msg>
+<var>${body}</var>
+<arg>email=${email}</arg>
+<arg>password=${password}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.185178" elapsed="0.000276"/>
+</kw>
+<kw name="POST" owner="RequestsLibrary">
+<msg time="2025-11-06T16:37:07.295657" level="INFO">POST Request : url=http://localhost:3000/api/v1/auth/login 
+ path_url=/api/v1/auth/login 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '57'} 
+ body=b'{"email": "adminisr@example.com", "password": "admin123"}' 
+ </msg>
+<msg time="2025-11-06T16:37:07.295794" level="INFO">POST Response : url=http://localhost:3000/api/v1/auth/login 
+ status=200, reason=OK 
+ headers={'X-Powered-By': 'Express', 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '306', 'ETag': 'W/"132-Tfc6bLtEiW7IefUnX1PSroGeSTg"', 'Date': 'Thu, 06 Nov 2025 19:37:07 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=5'} 
+ body={"success":true,"data":{"_id":"690940c2c9ae0d88e0176c70","name":"Admin User","email":"adminisr@example.com","role":"admin","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MDk0MGMyYzlhZTBkODhlMDE3NmM3MCIsImlhdCI6MTc2MjQ1NzgyNywiZXhwIjoxNzYyNTQ0MjI3fQ.lSpLRGdoN3qxJcAEKnVBOlsHFkGAXvpHFh5STKt8w3M"}} 
+ </msg>
+<msg time="2025-11-06T16:37:07.295953" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>${API_BASE_URL}${AUTH_ENDPOINT}/login</arg>
+<arg>json=${body}</arg>
+<arg>headers=${headers}</arg>
+<arg>expected_status=any</arg>
+<doc>Sends a POST request.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.185566" elapsed="0.110422"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2025-11-06T16:37:07.296078" elapsed="0.000063"/>
+</return>
+<msg time="2025-11-06T16:37:07.296321" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>${VALID_EMAIL}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<status status="PASS" start="2025-11-06T16:37:07.184405" elapsed="0.111953"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.297075" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.296512" elapsed="0.000633"/>
+</kw>
+<tag>api</tag>
+<tag>auth</tag>
+<tag>login</tag>
+<status status="PASS" start="2025-11-06T16:37:07.183855" elapsed="0.113435"/>
+</test>
+<test id="s1-t2" name="Failed Login With Invalid Password" line="19">
+<kw name="Login User" owner="auth_api">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.298618" level="INFO">${headers} = {'Content-Type': 'application/json'}</msg>
+<var>${headers}</var>
+<arg>Content-Type=application/json</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.298408" elapsed="0.000257"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.299069" level="INFO">${body} = {'email': 'nonexistent@example.com', 'password': 'wrongpassword'}</msg>
+<var>${body}</var>
+<arg>email=${email}</arg>
+<arg>password=${password}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.298794" elapsed="0.000307"/>
+</kw>
+<kw name="POST" owner="RequestsLibrary">
+<msg time="2025-11-06T16:37:07.304788" level="INFO">POST Request : url=http://localhost:3000/api/v1/auth/login 
+ path_url=/api/v1/auth/login 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '65'} 
+ body=b'{"email": "nonexistent@example.com", "password": "wrongpassword"}' 
+ </msg>
+<msg time="2025-11-06T16:37:07.304884" level="INFO">POST Response : url=http://localhost:3000/api/v1/auth/login 
+ status=401, reason=Unauthorized 
+ headers={'X-Powered-By': 'Express', 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '55', 'ETag': 'W/"37-5uDpJTljPBecOPs/j7OXFdPRcmQ"', 'Date': 'Thu, 06 Nov 2025 19:37:07 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=5'} 
+ body={"success":false,"message":"Invalid email or password"} 
+ </msg>
+<msg time="2025-11-06T16:37:07.305036" level="INFO">${response} = &lt;Response [401]&gt;</msg>
+<var>${response}</var>
+<arg>${API_BASE_URL}${AUTH_ENDPOINT}/login</arg>
+<arg>json=${body}</arg>
+<arg>headers=${headers}</arg>
+<arg>expected_status=any</arg>
+<doc>Sends a POST request.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.299221" elapsed="0.005848"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2025-11-06T16:37:07.305157" elapsed="0.000055"/>
+</return>
+<msg time="2025-11-06T16:37:07.305381" level="INFO">${response} = &lt;Response [401]&gt;</msg>
+<var>${response}</var>
+<arg>${INVALID_EMAIL}</arg>
+<arg>${WRONG_PASSWORD}</arg>
+<status status="PASS" start="2025-11-06T16:37:07.298040" elapsed="0.007372"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.306092" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>401</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.305555" elapsed="0.000609"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${response.json()}[message]</arg>
+<arg>Invalid email or password</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.306291" elapsed="0.000577"/>
+</kw>
+<tag>api</tag>
+<tag>auth</tag>
+<tag>login</tag>
+<status status="PASS" start="2025-11-06T16:37:07.297566" elapsed="0.009430"/>
+</test>
+<test id="s1-t3" name="Failed Login With Non-existent Email" line="25">
+<kw name="Login User" owner="auth_api">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.308127" level="INFO">${headers} = {'Content-Type': 'application/json'}</msg>
+<var>${headers}</var>
+<arg>Content-Type=application/json</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.307946" elapsed="0.000211"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.308675" level="INFO">${body} = {'email': 'nonexistent@example.com', 'password': 'admin123'}</msg>
+<var>${body}</var>
+<arg>email=${email}</arg>
+<arg>password=${password}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.308416" elapsed="0.000290"/>
+</kw>
+<kw name="POST" owner="RequestsLibrary">
+<msg time="2025-11-06T16:37:07.315542" level="INFO">POST Request : url=http://localhost:3000/api/v1/auth/login 
+ path_url=/api/v1/auth/login 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '60'} 
+ body=b'{"email": "nonexistent@example.com", "password": "admin123"}' 
+ </msg>
+<msg time="2025-11-06T16:37:07.315733" level="INFO">POST Response : url=http://localhost:3000/api/v1/auth/login 
+ status=401, reason=Unauthorized 
+ headers={'X-Powered-By': 'Express', 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '55', 'ETag': 'W/"37-5uDpJTljPBecOPs/j7OXFdPRcmQ"', 'Date': 'Thu, 06 Nov 2025 19:37:07 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=5'} 
+ body={"success":false,"message":"Invalid email or password"} 
+ </msg>
+<msg time="2025-11-06T16:37:07.315874" level="INFO">${response} = &lt;Response [401]&gt;</msg>
+<var>${response}</var>
+<arg>${API_BASE_URL}${AUTH_ENDPOINT}/login</arg>
+<arg>json=${body}</arg>
+<arg>headers=${headers}</arg>
+<arg>expected_status=any</arg>
+<doc>Sends a POST request.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.308827" elapsed="0.007077"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2025-11-06T16:37:07.315985" elapsed="0.000040"/>
+</return>
+<msg time="2025-11-06T16:37:07.316179" level="INFO">${response} = &lt;Response [401]&gt;</msg>
+<var>${response}</var>
+<arg>nonexistent@example.com</arg>
+<arg>${VALID_PASSWORD}</arg>
+<status status="PASS" start="2025-11-06T16:37:07.307630" elapsed="0.008577"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2025-11-06T16:37:07.316823" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>401</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-06T16:37:07.316336" elapsed="0.000545"/>
+</kw>
+<tag>api</tag>
+<tag>auth</tag>
+<tag>login</tag>
+<status status="PASS" start="2025-11-06T16:37:07.307233" elapsed="0.009761"/>
+</test>
+<status status="PASS" start="2025-11-06T16:37:07.006010" elapsed="0.311392"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="3" fail="0" skip="0">api</stat>
+<stat pass="3" fail="0" skip="0">auth</stat>
+<stat pass="3" fail="0" skip="0">login</stat>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="3" fail="0" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

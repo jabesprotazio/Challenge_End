@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-11-07T15:25:14.743779" rpa="false" schemaversion="5">
+<suite id="s1" name="Auth" source="C:\QAx\projects\cinema-challenge-end\tests\api\ui\auth">
+<suite id="s1-s1" name="User Login" source="C:\QAx\projects\cinema-challenge-end\tests\api\ui\auth\user_login.robot">
+<test id="s1-s1-t1" name="Successful User Login Via UI" line="9">
+<kw name="Open Application" owner="base" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-11-07T15:25:15.352603" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\QAx\\projects\\cinema-challenge-end\\browser\\traces\\temp\\46cb0e81-1b9b-4773-8109-470f6b295692"}</msg>
+<msg time="2025-11-07T15:25:15.430505" level="INFO">Starting Browser process C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:54530</msg>
+<msg time="2025-11-07T15:25:19.475206" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\QAx\\projects\\cinema-challenge-end\\browser\\traces\\temp\\46cb0e81-1b9b-4773-8109-470f6b295692"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=false</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-11-07T15:25:15.351223" elapsed="4.124301"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-11-07T15:25:20.946567" level="INFO">Successfully initialized new page object and opened url: http://localhost:3002/</msg>
+<msg time="2025-11-07T15:25:20.946747" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-11-07T15:25:19.475950" elapsed="1.471192"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:21.264846" level="INFO">Waited for Element with selector text=Welcome to Cinema App at state visible</msg>
+<arg>text=Welcome to Cinema App</arg>
+<arg>visible</arg>
+<arg>2</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:20.947641" elapsed="0.317839"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:21.267796" level="INFO">Aplicação aberta com sucesso</msg>
+<arg>Aplicação aberta com sucesso</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.266297" elapsed="0.001773"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:15.348773" elapsed="5.919717"/>
+</kw>
+<kw name="Navigate To Login Page" owner="LoginPage">
+<kw name="Go To" owner="Browser">
+<msg time="2025-11-07T15:25:21.455791" level="INFO">Successfully opened URL http://localhost:3002/login</msg>
+<arg>${BASE_URL}${LOGIN_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.271050" elapsed="0.185047"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:21.561347" level="INFO">Waited for Element with selector css=#email at state visible</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.456532" elapsed="0.105013"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:21.562200" level="INFO">Página de login carregada</msg>
+<arg>Página de login carregada</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.561799" elapsed="0.000478"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:21.269404" elapsed="0.293022"/>
+</kw>
+<kw name="Input Login Credentials" owner="LoginPage">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-07T15:25:21.563965" level="INFO">Fills the text 'adminisr@example.com' in the given field.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.563247" elapsed="0.046343"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-07T15:25:21.611504" level="INFO">Fills the text 'admin123' in the given field.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.610214" elapsed="0.028943"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:21.640723" level="INFO">Credenciais preenchidas: adminisr@example.com</msg>
+<arg>Credenciais preenchidas: ${email}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.639585" elapsed="0.001305"/>
+</kw>
+<arg>adminisr@example.com</arg>
+<arg>admin123</arg>
+<status status="PASS" start="2025-11-07T15:25:21.562659" elapsed="0.078525"/>
+</kw>
+<kw name="Click Login Button" owner="LoginPage">
+<kw name="Click" owner="Browser">
+<msg time="2025-11-07T15:25:21.644214" level="INFO">Clicks the element '//button[contains(text(), 'Entrar')]'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.642575" elapsed="0.125423"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:21.769320" level="INFO">Botão de login clicado</msg>
+<arg>Botão de login clicado</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.768541" elapsed="0.000990"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:21.641616" elapsed="0.128200"/>
+</kw>
+<kw name="Login Should Succeed" owner="LoginPage">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:22.025820" level="INFO">Waited for Element with selector text=Welcome to Cinema App at state visible</msg>
+<arg>text=Welcome to Cinema App</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:21.771492" elapsed="0.254721"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:22.027476" level="INFO">Login realizado com sucesso</msg>
+<arg>Login realizado com sucesso</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.026669" elapsed="0.000974"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<msg time="2025-11-07T15:25:22.032817" level="INFO">${current_url} = http://localhost:3002/</msg>
+<var>${current_url}</var>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.028008" elapsed="0.004884"/>
+</kw>
+<kw name="Should Not Contain" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>/login</arg>
+<doc>Fails if ``container`` contains ``item`` one or more times.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.033129" elapsed="0.000490"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:21.770278" elapsed="0.263456"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:22.034291" level="INFO">Login realizado com sucesso!</msg>
+<arg>Login realizado com sucesso!</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.033957" elapsed="0.000409"/>
+</kw>
+<kw name="Teardown Test" owner="base" type="TEARDOWN">
+<kw name="Run Keyword If Test Failed" owner="BuiltIn">
+<arg>Take Screenshot</arg>
+<doc>Runs the given keyword with the given arguments, if the test failed.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.035601" elapsed="0.000313"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2025-11-07T15:25:22.401557" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.036099" elapsed="0.365849"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:22.034956" elapsed="0.367229"/>
+</kw>
+<tag>auth</tag>
+<tag>login</tag>
+<tag>smoke</tag>
+<tag>ui</tag>
+<status status="PASS" start="2025-11-07T15:25:15.347457" elapsed="7.054835"/>
+</test>
+<test id="s1-s1-t2" name="Failed Login With Wrong Password Via UI" line="17">
+<kw name="Open Application" owner="base" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-11-07T15:25:22.418628" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\QAx\\projects\\cinema-challenge-end\\browser\\traces\\temp\\2321c46d-8c57-4917-a7bc-c60d1debcf18"}</msg>
+<msg time="2025-11-07T15:25:22.773963" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\QAx\\projects\\cinema-challenge-end\\browser\\traces\\temp\\2321c46d-8c57-4917-a7bc-c60d1debcf18"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=false</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.417279" elapsed="0.356995"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-11-07T15:25:23.960781" level="INFO">Successfully initialized new page object and opened url: http://localhost:3002/</msg>
+<msg time="2025-11-07T15:25:23.960886" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-11-07T15:25:22.774671" elapsed="1.186433"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:24.260289" level="INFO">Waited for Element with selector text=Welcome to Cinema App at state visible</msg>
+<arg>text=Welcome to Cinema App</arg>
+<arg>visible</arg>
+<arg>2</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:23.961355" elapsed="0.299316"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:24.261935" level="INFO">Aplicação aberta com sucesso</msg>
+<arg>Aplicação aberta com sucesso</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.261134" elapsed="0.000977"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:22.416431" elapsed="1.845928"/>
+</kw>
+<kw name="Navigate To Login Page" owner="LoginPage">
+<kw name="Go To" owner="Browser">
+<msg time="2025-11-07T15:25:24.461218" level="INFO">Successfully opened URL http://localhost:3002/login</msg>
+<arg>${BASE_URL}${LOGIN_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.263596" elapsed="0.198058"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:24.620524" level="INFO">Waited for Element with selector css=#email at state visible</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.462056" elapsed="0.158923"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:24.621671" level="INFO">Página de login carregada</msg>
+<arg>Página de login carregada</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.621271" elapsed="0.000484"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:24.262825" elapsed="0.359084"/>
+</kw>
+<kw name="Input Login Credentials" owner="LoginPage">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-07T15:25:24.623615" level="INFO">Fills the text 'adminisr@example.com' in the given field.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.622854" elapsed="0.047507"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-07T15:25:24.672411" level="INFO">Fills the text 'wrongpassword' in the given field.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.670782" elapsed="0.041332"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:24.713024" level="INFO">Credenciais preenchidas: adminisr@example.com</msg>
+<arg>Credenciais preenchidas: ${email}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.712515" elapsed="0.000605"/>
+</kw>
+<arg>adminisr@example.com</arg>
+<arg>wrongpassword</arg>
+<status status="PASS" start="2025-11-07T15:25:24.622256" elapsed="0.090996"/>
+</kw>
+<kw name="Click Login Button" owner="LoginPage">
+<kw name="Click" owner="Browser">
+<msg time="2025-11-07T15:25:24.714899" level="INFO">Clicks the element '//button[contains(text(), 'Entrar')]'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.714116" elapsed="0.116379"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:24.831267" level="INFO">Botão de login clicado</msg>
+<arg>Botão de login clicado</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.830815" elapsed="0.000559"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:24.713495" elapsed="0.118027"/>
+</kw>
+<kw name="Login Should Fail" owner="LoginPage">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-07T15:25:27.833824" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-07T15:25:24.832438" elapsed="3.001761"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<msg time="2025-11-07T15:25:27.841754" level="INFO">${current_url} = http://localhost:3002/login</msg>
+<var>${current_url}</var>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2025-11-07T15:25:27.834801" elapsed="0.007057"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>/login</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-11-07T15:25:27.842257" elapsed="0.000712"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:27.843776" level="INFO">Login falhou - Permaneceu na página de login</msg>
+<arg>Login falhou - Permaneceu na página de login</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:27.843284" elapsed="0.000616"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:27.891128" level="INFO">Waited for Element with selector css=#email at state visible</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:27.844407" elapsed="0.047073"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:27.906435" level="INFO">Waited for Element with selector css=#password at state visible</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:27.891985" elapsed="0.014760"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<msg time="2025-11-07T15:25:28.480478" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2025-11-07T15:25:27.907211" elapsed="0.573702"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:28.482308" level="INFO">Login falhou corretamente</msg>
+<arg>Login falhou corretamente</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:28.481349" elapsed="0.001266"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:24.831821" elapsed="3.651049"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:28.484039" level="INFO">Login com senha errada rejeitado corretamente</msg>
+<arg>Login com senha errada rejeitado corretamente</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:28.483270" elapsed="0.000984"/>
+</kw>
+<kw name="Teardown Test" owner="base" type="TEARDOWN">
+<kw name="Run Keyword If Test Failed" owner="BuiltIn">
+<arg>Take Screenshot</arg>
+<doc>Runs the given keyword with the given arguments, if the test failed.</doc>
+<status status="PASS" start="2025-11-07T15:25:28.486787" elapsed="0.000665"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2025-11-07T15:25:29.083182" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-07T15:25:28.488388" elapsed="0.595100"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:28.485553" elapsed="0.598122"/>
+</kw>
+<tag>auth</tag>
+<tag>login</tag>
+<tag>ui</tag>
+<status status="PASS" start="2025-11-07T15:25:22.412323" elapsed="6.671444"/>
+</test>
+<test id="s1-s1-t3" name="Failed Login With Invalid Email Via UI" line="25">
+<kw name="Open Application" owner="base" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-11-07T15:25:29.098316" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\QAx\\projects\\cinema-challenge-end\\browser\\traces\\temp\\0022aa74-6bfe-4b0d-a021-7c53322e866b"}</msg>
+<msg time="2025-11-07T15:25:29.410026" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\QAx\\projects\\cinema-challenge-end\\browser\\traces\\temp\\0022aa74-6bfe-4b0d-a021-7c53322e866b"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=false</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-11-07T15:25:29.096864" elapsed="0.313641"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-11-07T15:25:30.579178" level="INFO">Successfully initialized new page object and opened url: http://localhost:3002/</msg>
+<msg time="2025-11-07T15:25:30.579324" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-11-07T15:25:29.411166" elapsed="1.168439"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:30.977118" level="INFO">Waited for Element with selector text=Welcome to Cinema App at state visible</msg>
+<arg>text=Welcome to Cinema App</arg>
+<arg>visible</arg>
+<arg>2</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:30.580152" elapsed="0.397282"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:30.978282" level="INFO">Aplicação aberta com sucesso</msg>
+<arg>Aplicação aberta com sucesso</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:30.977765" elapsed="0.000619"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:29.096205" elapsed="1.882331"/>
+</kw>
+<kw name="Navigate To Login Page" owner="LoginPage">
+<kw name="Go To" owner="Browser">
+<msg time="2025-11-07T15:25:31.175602" level="INFO">Successfully opened URL http://localhost:3002/login</msg>
+<arg>${BASE_URL}${LOGIN_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2025-11-07T15:25:30.979646" elapsed="0.196323"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:31.350064" level="INFO">Waited for Element with selector css=#email at state visible</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.176381" elapsed="0.174044"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:31.351410" level="INFO">Página de login carregada</msg>
+<arg>Página de login carregada</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.350812" elapsed="0.000752"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:30.978846" elapsed="0.372893"/>
+</kw>
+<kw name="Input Login Credentials" owner="LoginPage">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-07T15:25:31.353791" level="INFO">Fills the text 'invalid@example.com' in the given field.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.352751" elapsed="0.038265"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-11-07T15:25:31.393836" level="INFO">Fills the text 'admin123' in the given field.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.391594" elapsed="0.026565"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:31.419247" level="INFO">Credenciais preenchidas: invalid@example.com</msg>
+<arg>Credenciais preenchidas: ${email}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.418542" elapsed="0.000798"/>
+</kw>
+<arg>invalid@example.com</arg>
+<arg>admin123</arg>
+<status status="PASS" start="2025-11-07T15:25:31.352058" elapsed="0.067401"/>
+</kw>
+<kw name="Click Login Button" owner="LoginPage">
+<kw name="Click" owner="Browser">
+<msg time="2025-11-07T15:25:31.421579" level="INFO">Clicks the element '//button[contains(text(), 'Entrar')]'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.420592" elapsed="0.112751"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:31.535593" level="INFO">Botão de login clicado</msg>
+<arg>Botão de login clicado</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.534600" elapsed="0.001252"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:31.419697" elapsed="0.116527"/>
+</kw>
+<kw name="Login Should Fail" owner="LoginPage">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-07T15:25:34.540586" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-07T15:25:31.538511" elapsed="3.002310"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<msg time="2025-11-07T15:25:34.548558" level="INFO">${current_url} = http://localhost:3002/login</msg>
+<var>${current_url}</var>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2025-11-07T15:25:34.541194" elapsed="0.007476"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>/login</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-11-07T15:25:34.549035" elapsed="0.000697"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:34.550561" level="INFO">Login falhou - Permaneceu na página de login</msg>
+<arg>Login falhou - Permaneceu na página de login</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:34.550050" elapsed="0.000663"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:34.592967" level="INFO">Waited for Element with selector css=#email at state visible</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:34.551044" elapsed="0.042268"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T15:25:34.607876" level="INFO">Waited for Element with selector css=#password at state visible</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>visible</arg>
+<arg>5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T15:25:34.593712" elapsed="0.014426"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<msg time="2025-11-07T15:25:35.131292" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-2.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-2.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2025-11-07T15:25:34.608477" elapsed="0.523342"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:35.133216" level="INFO">Login falhou corretamente</msg>
+<arg>Login falhou corretamente</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:35.132340" elapsed="0.001099"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:31.536992" elapsed="3.596807"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T15:25:35.135146" level="INFO">Login com email inválido rejeitado corretamente</msg>
+<arg>Login com email inválido rejeitado corretamente</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T15:25:35.134277" elapsed="0.001143"/>
+</kw>
+<kw name="Teardown Test" owner="base" type="TEARDOWN">
+<kw name="Run Keyword If Test Failed" owner="BuiltIn">
+<arg>Take Screenshot</arg>
+<doc>Runs the given keyword with the given arguments, if the test failed.</doc>
+<status status="PASS" start="2025-11-07T15:25:35.139274" elapsed="0.001036"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2025-11-07T15:25:35.516650" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-07T15:25:35.140874" elapsed="0.376004"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:25:35.136378" elapsed="0.380832"/>
+</kw>
+<tag>auth</tag>
+<tag>login</tag>
+<tag>ui</tag>
+<status status="PASS" start="2025-11-07T15:25:29.092736" elapsed="6.424598"/>
+</test>
+<status status="PASS" start="2025-11-07T15:25:14.808755" elapsed="20.716231"/>
+</suite>
+<status status="PASS" start="2025-11-07T15:25:14.747324" elapsed="20.785225"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="3" fail="0" skip="0">auth</stat>
+<stat pass="3" fail="0" skip="0">login</stat>
+<stat pass="1" fail="0" skip="0">smoke</stat>
+<stat pass="3" fail="0" skip="0">ui</stat>
+</tag>
+<suite>
+<stat name="Auth" id="s1" pass="3" fail="0" skip="0">Auth</stat>
+<stat name="User Login" id="s1-s1" pass="3" fail="0" skip="0">Auth.User Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

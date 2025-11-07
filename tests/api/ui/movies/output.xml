@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-11-07T11:16:07.022967" rpa="false" schemaversion="5">
+<suite id="s1" name="Browse Movies" source="C:\QAx\projects\cinema-challenge-end\tests\api\ui\movies\browse_movies.robot">
+<test id="s1-t1" name="Verificar Que Lista De Filmes Carrega Corretamente" line="7">
+<kw name="Navigate To Movies Page" owner="MovieListPage">
+<kw name="Open Application" owner="base">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-11-07T11:16:07.290787" level="INFO">{"browser": "chromium", "headless": true, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\QAx\\projects\\cinema-challenge-end\\tests\\api\\ui\\movies\\browser\\traces\\temp\\38de9ef0-6b73-47c3-b7b3-4654c2aa0c9b"}</msg>
+<msg time="2025-11-07T11:16:07.323375" level="INFO">Starting Browser process C:\Users\James\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:61884</msg>
+<msg time="2025-11-07T11:16:09.099960" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":true,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\QAx\\projects\\cinema-challenge-end\\tests\\api\\ui\\movies\\browser\\traces\\temp\\38de9ef0-6b73-47c3-b7b3-4654c2aa0c9b"}</msg>
+<arg>${BROWSER}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-11-07T11:16:07.289993" elapsed="1.810222"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-11-07T11:16:12.508313" level="INFO">Successfully initialized new page object and opened url: http://localhost:3002/</msg>
+<msg time="2025-11-07T11:16:12.508451" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-11-07T11:16:09.100530" elapsed="3.408138"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T11:16:12.755059" level="INFO">Waited for Element with selector text=Welcome to Cinema App at state visible</msg>
+<arg>text=Welcome to Cinema App</arg>
+<arg>visible</arg>
+<arg>2</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.508896" elapsed="0.246355"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T11:16:12.755895" level="INFO">Aplicação aberta com sucesso</msg>
+<arg>Aplicação aberta com sucesso</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.755490" elapsed="0.000487"/>
+</kw>
+<status status="PASS" start="2025-11-07T11:16:07.289143" elapsed="5.466980"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-11-07T11:16:12.757049" level="INFO">Clicks the element 'header[class='header'] li:nth-child(1) a:nth-child(1)'.</msg>
+<arg>header[class='header'] li:nth-child(1) a:nth-child(1)</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.756296" elapsed="0.173843"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T11:16:12.943423" level="INFO">Waited for Element with selector css=.movie-card at state visible</msg>
+<arg>${MOVIE_GRID}</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.930581" elapsed="0.013010"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T11:16:12.944083" level="INFO">Página de filmes carregada</msg>
+<arg>Página de filmes carregada</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.943786" elapsed="0.000351"/>
+</kw>
+<status status="PASS" start="2025-11-07T11:16:07.288626" elapsed="5.655605"/>
+</kw>
+<kw name="Verify Movies List Is Loaded" owner="MovieListPage">
+<kw name="Get Element Count" owner="Browser">
+<arg>${MOVIE_GRID}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.944788" elapsed="0.007036"/>
+</kw>
+<status status="PASS" start="2025-11-07T11:16:12.944409" elapsed="0.007568"/>
+</kw>
+<msg time="2025-11-07T11:16:12.971531" level="INFO">Switching context to context=257bd7c7-d22d-4543-832e-b765fa66be04 in CURRENT</msg>
+<msg time="2025-11-07T11:16:12.978785" level="INFO">Successfully changed active context: context=257bd7c7-d22d-4543-832e-b765fa66be04</msg>
+<msg time="2025-11-07T11:16:12.990815" level="INFO">Successfully closed Context</msg>
+<tag>movies</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-07T11:16:07.287778" elapsed="5.664362"/>
+</test>
+<test id="s1-t2" name="Verificar Filme Especifico" line="12">
+<kw name="Navigate To Movies Page" owner="MovieListPage">
+<kw name="Open Application" owner="base">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-11-07T11:16:12.996149" level="INFO">Switching browser to browser=fea8e1e6-b84f-418d-8f14-e9d6b8c7dc4b</msg>
+<msg time="2025-11-07T11:16:12.998591" level="INFO">Successfully changed active browser: browser=fea8e1e6-b84f-418d-8f14-e9d6b8c7dc4b</msg>
+<msg time="2025-11-07T11:16:12.998716" level="INFO">Reusing existing browser with id: browser=fea8e1e6-b84f-418d-8f14-e9d6b8c7dc4b</msg>
+<arg>${BROWSER}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.995521" elapsed="0.003280"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-11-07T11:16:13.340730" level="INFO">Successfully initialized new page object and opened url: http://localhost:3002/</msg>
+<msg time="2025-11-07T11:16:13.340831" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-11-07T11:16:12.999006" elapsed="0.342026"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T11:16:13.472021" level="INFO">Waited for Element with selector text=Welcome to Cinema App at state visible</msg>
+<arg>text=Welcome to Cinema App</arg>
+<arg>visible</arg>
+<arg>2</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.341290" elapsed="0.130964"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T11:16:13.472812" level="INFO">Aplicação aberta com sucesso</msg>
+<arg>Aplicação aberta com sucesso</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.472515" elapsed="0.000356"/>
+</kw>
+<status status="PASS" start="2025-11-07T11:16:12.995112" elapsed="0.477842"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-11-07T11:16:13.473589" level="INFO">Clicks the element 'header[class='header'] li:nth-child(1) a:nth-child(1)'.</msg>
+<arg>header[class='header'] li:nth-child(1) a:nth-child(1)</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.473080" elapsed="0.094148"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-07T11:16:13.585968" level="INFO">Waited for Element with selector css=.movie-card at state visible</msg>
+<arg>${MOVIE_GRID}</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.567576" elapsed="0.018604"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T11:16:13.586925" level="INFO">Página de filmes carregada</msg>
+<arg>Página de filmes carregada</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.586578" elapsed="0.000408"/>
+</kw>
+<status status="PASS" start="2025-11-07T11:16:12.994441" elapsed="0.592632"/>
+</kw>
+<kw name="Verify Movies List Is Loaded" owner="MovieListPage">
+<kw name="Get Element Count" owner="Browser">
+<arg>${MOVIE_GRID}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.587644" elapsed="0.005631"/>
+</kw>
+<status status="PASS" start="2025-11-07T11:16:13.587247" elapsed="0.006193"/>
+</kw>
+<kw name="Verify Movie Title Equals" owner="MovieListPage">
+<kw name="Get First Movie Title" owner="MovieListPage">
+<kw name="Get Text" owner="Browser">
+<msg time="2025-11-07T11:16:13.628812" level="INFO">Text: 'Poeira em alto mar'</msg>
+<msg time="2025-11-07T11:16:13.628964" level="INFO">${title} = Poeira em alto mar</msg>
+<var>${title}</var>
+<arg>${MOVIE_TITLE}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.594531" elapsed="0.034485"/>
+</kw>
+<kw name="Strip String" owner="String">
+<msg time="2025-11-07T11:16:13.629567" level="INFO">${title} = Poeira em alto mar</msg>
+<var>${title}</var>
+<arg>${title}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.629198" elapsed="0.000403"/>
+</kw>
+<return>
+<value>${title}</value>
+<status status="PASS" start="2025-11-07T11:16:13.629675" elapsed="0.000163"/>
+</return>
+<msg time="2025-11-07T11:16:13.630013" level="INFO">${actual_title} = Poeira em alto mar</msg>
+<var>${actual_title}</var>
+<status status="PASS" start="2025-11-07T11:16:13.594146" elapsed="0.035900"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${actual_title}</arg>
+<arg>${expected_title}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.630166" elapsed="0.000319"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-07T11:16:13.630863" level="INFO">Título verificado: "Poeira em alto mar"</msg>
+<arg>Título verificado: "${actual_title}"</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-07T11:16:13.630623" elapsed="0.000292"/>
+</kw>
+<arg>Poeira em alto mar</arg>
+<status status="PASS" start="2025-11-07T11:16:13.593635" elapsed="0.037358"/>
+</kw>
+<msg time="2025-11-07T11:16:13.647877" level="INFO">Switching context to context=8a865855-db78-49ed-9e74-263c01b79612 in CURRENT</msg>
+<msg time="2025-11-07T11:16:13.661051" level="INFO">Successfully changed active context: context=8a865855-db78-49ed-9e74-263c01b79612</msg>
+<msg time="2025-11-07T11:16:13.667225" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2025-11-07T11:16:12.991552" elapsed="0.639577"/>
+</test>
+<status status="PASS" start="2025-11-07T11:16:07.024933" elapsed="6.643386"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">movies</stat>
+<stat pass="1" fail="0" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Browse Movies" id="s1" pass="2" fail="0" skip="0">Browse Movies</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-07T11:16:07.072779" level="WARN">Error in file 'C:\QAx\projects\cinema-challenge-end\resources\pages\movies\MovieListPage.resource' on line 34: The '[Return]' setting is deprecated. Use the 'RETURN' statement instead.</msg>
+</errors>
+</robot>
